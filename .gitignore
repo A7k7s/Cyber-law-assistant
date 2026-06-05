@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+.env
+data/
+vector_db/index.faiss
+vector_db/index.pkl
+test.txt
+*.pyc
